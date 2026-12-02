@@ -8,7 +8,7 @@
 
 ## Overview
 
-An independent data visualization, lexical analysis, and interactive web explorer created by **Eva Lendaro**, built on the open-access supplementary systematic review data from *Zbinden, Lendaro & Ortiz-Catalan (Journal of NeuroEngineering and Rehabilitation, 2022)* ([doi:10.1186/s12984-022-01006-6](https://doi.org/10.1186/s12984-022-01006-6)).
+An independent data visualization, lexical analysis, and interactive web explorer created by **[Eva Lendaro](https://evalendaro.github.io/)**, built on the open-access supplementary systematic review data from *Zbinden, Lendaro & Ortiz-Catalan (Journal of NeuroEngineering and Rehabilitation, 2022)* ([doi:10.1186/s12984-022-01006-6](https://doi.org/10.1186/s12984-022-01006-6)).
 
 | Resource | Description | Link |
 | :--- | :--- | :--- |
