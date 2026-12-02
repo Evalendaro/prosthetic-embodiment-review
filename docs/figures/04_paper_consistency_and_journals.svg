@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 465" width="980" height="465" role="img" aria-label="Conceptual Inconsistency Within Papers &amp; Publication Landscape">
+<defs>
+  <style>
+    text { font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .fig-title { font-size: 18px; font-weight: 700; fill: #0F172A; letter-spacing: -0.015em; }
+    .fig-sub { font-size: 12.5px; font-weight: 400; fill: #64748B; }
+    .sec-head { font-size: 12px; font-weight: 700; fill: #334155; letter-spacing: 0.04em; text-transform: uppercase; }
+    .lbl { font-size: 12px; font-weight: 500; fill: #0F172A; }
+    .lbl-bold { font-size: 12px; font-weight: 700; fill: #0F172A; }
+    .lbl-muted { font-size: 11.5px; font-weight: 500; fill: #64748B; }
+    .num { font-size: 11.5px; font-weight: 600; fill: #334155; }
+    .footer { font-size: 11px; fill: #64748B; }
+  </style>
+</defs>
+<rect x="0.5" y="0.5" width="979" height="464" rx="12" fill="#FFFFFF" stroke="#E2E8F0" />
+<text x="28" y="34" class="fig-title">Conceptual Inconsistency Within Papers &amp; Publication Landscape</text>
+<text x="28" y="54" class="fig-sub">Left: Consistency profile &amp; definitions per article (N = 120) · Right: Top 10 publication venues by theme profile</text>
+<line x1="28" y1="68" x2="952" y2="68" stroke="#E2E8F0" stroke-width="1" />
+<line x1="468" y1="84" x2="468" y2="419" stroke="#E2E8F0" stroke-width="1" />
+<text x="28" y="96" class="sec-head">A. Paper-Level Consistency (N = 120)</text>
+<text x="28" y="125" class="lbl-bold">Phenomenology only</text>
+<text x="448" y="125" text-anchor="end" class="num">39 papers (32.5%)</text>
+<rect x="28" y="131" width="420" height="13" rx="4" fill="#F8FAFC" />
+<rect x="28" y="131" width="364.0" height="13" rx="4" fill="#1D4ED8" />
+<text x="28" y="167" class="lbl-bold">Undefined (N.A.)</text>
+<text x="448" y="167" text-anchor="end" class="num">34 papers (28.3%)</text>
+<rect x="28" y="173" width="420" height="13" rx="4" fill="#F8FAFC" />
+<rect x="28" y="173" width="317.3" height="13" rx="4" fill="#94A3B8" />
+<text x="28" y="209" class="lbl-bold">Body representation only</text>
+<text x="448" y="209" text-anchor="end" class="num">25 papers (20.8%)</text>
+<rect x="28" y="215" width="420" height="13" rx="4" fill="#F8FAFC" />
+<rect x="28" y="215" width="233.3" height="13" rx="4" fill="#C2410C" />
+<text x="28" y="251" class="lbl-bold">Multiple themes in same paper</text>
+<text x="448" y="251" text-anchor="end" class="num">18 papers (15.0%)</text>
+<rect x="28" y="257" width="420" height="13" rx="4" fill="#F8FAFC" />
+<rect x="28" y="257" width="168.0" height="13" rx="4" fill="#D97706" />
+<text x="28" y="293" class="lbl-bold">Mixed single definition</text>
+<text x="448" y="293" text-anchor="end" class="num">4 papers (3.3%)</text>
+<rect x="28" y="299" width="420" height="13" rx="4" fill="#F8FAFC" />
+<rect x="28" y="299" width="37.3" height="13" rx="4" fill="#0F766E" />
+<line x1="28" y1="330" x2="448" y2="330" stroke="#E2E8F0" />
+<text x="28" y="349" class="sec-head">Definitions Extracted per Paper (29 papers have ≥ 2)</text>
+<rect x="28.0" y="360" width="78" height="52" rx="7" fill="#F8FAFC" stroke="#E2E8F0" />
+<text x="67.0" y="383" text-anchor="middle" font-size="16" font-weight="700" fill="#94A3B8">34</text>
+<text x="67.0" y="401" text-anchor="middle" font-size="11" fill="#64748B">0 (N.A.)</text>
+<rect x="113.5" y="360" width="78" height="52" rx="7" fill="#F8FAFC" stroke="#E2E8F0" />
+<text x="152.5" y="383" text-anchor="middle" font-size="16" font-weight="700" fill="#1D4ED8">57</text>
+<text x="152.5" y="401" text-anchor="middle" font-size="11" fill="#64748B">1 def</text>
+<rect x="199.0" y="360" width="78" height="52" rx="7" fill="#F8FAFC" stroke="#E2E8F0" />
+<text x="238.0" y="383" text-anchor="middle" font-size="16" font-weight="700" fill="#D97706">21</text>
+<text x="238.0" y="401" text-anchor="middle" font-size="11" fill="#64748B">2 defs</text>
+<rect x="284.5" y="360" width="78" height="52" rx="7" fill="#F8FAFC" stroke="#E2E8F0" />
+<text x="323.5" y="383" text-anchor="middle" font-size="16" font-weight="700" fill="#D97706">6</text>
+<text x="323.5" y="401" text-anchor="middle" font-size="11" fill="#64748B">3 defs</text>
+<rect x="370.0" y="360" width="78" height="52" rx="7" fill="#F8FAFC" stroke="#E2E8F0" />
+<text x="409.0" y="383" text-anchor="middle" font-size="16" font-weight="700" fill="#C2410C">2</text>
+<text x="409.0" y="401" text-anchor="middle" font-size="11" fill="#64748B">4 defs</text>
+<text x="492" y="96" class="sec-head">B. Top 10 Publication Venues (Normalized)</text>
+<rect x="492" y="106" width="10" height="10" rx="2" fill="#1D4ED8" />
+<text x="506" y="115" font-size="11" fill="#64748B">Phen.</text>
+<rect x="554" y="106" width="10" height="10" rx="2" fill="#C2410C" />
+<text x="568" y="115" font-size="11" fill="#64748B">Body Rep.</text>
+<rect x="630" y="106" width="10" height="10" rx="2" fill="#D97706" />
+<text x="644" y="115" font-size="11" fill="#64748B">Multi/Mix</text>
+<rect x="706" y="106" width="10" height="10" rx="2" fill="#94A3B8" />
+<text x="720" y="115" font-size="11" fill="#64748B">N.A.</text>
+<text x="724" y="149.0" text-anchor="end" font-size="11.5" font-weight="500" fill="#0F172A">Scientific Reports</text>
+<rect x="734.0" y="138.0" width="62.0" height="15" rx="2" fill="#1D4ED8" />
+<rect x="797.0" y="138.0" width="62.0" height="15" rx="2" fill="#C2410C" />
+<rect x="860.0" y="138.0" width="41.3" height="15" rx="2" fill="#D97706" />
+<rect x="902.3" y="138.0" width="20.7" height="15" rx="2" fill="#94A3B8" />
+<text x="930.0" y="149.0" font-size="11.5" font-weight="700" fill="#334155">9</text>
+<text x="724" y="177.0" text-anchor="end" font-size="11.5" font-weight="500" fill="#0F172A">Frontiers in Neurorobotics</text>
+<rect x="734.0" y="166.0" width="82.7" height="15" rx="2" fill="#1D4ED8" />
+<rect x="817.7" y="166.0" width="62.0" height="15" rx="2" fill="#D97706" />
+<rect x="880.7" y="166.0" width="20.7" height="15" rx="2" fill="#94A3B8" />
+<text x="908.3" y="177.0" font-size="11.5" font-weight="700" fill="#334155">8</text>
+<text x="724" y="205.0" text-anchor="end" font-size="11.5" font-weight="500" fill="#0F172A">Journal of Neural Engineering</text>
+<rect x="734.0" y="194.0" width="41.3" height="15" rx="2" fill="#C2410C" />
+<rect x="776.3" y="194.0" width="62.0" height="15" rx="2" fill="#94A3B8" />
+<text x="845.3" y="205.0" font-size="11.5" font-weight="700" fill="#334155">5</text>
+<text x="724" y="233.0" text-anchor="end" font-size="11.5" font-weight="500" fill="#0F172A">Consciousness and Cognition</text>
+<rect x="734.0" y="222.0" width="20.7" height="15" rx="2" fill="#1D4ED8" />
+<rect x="755.7" y="222.0" width="41.3" height="15" rx="2" fill="#C2410C" />
+<rect x="798.0" y="222.0" width="41.3" height="15" rx="2" fill="#D97706" />
+<text x="846.3" y="233.0" font-size="11.5" font-weight="700" fill="#334155">5</text>
+<text x="724" y="261.0" text-anchor="end" font-size="11.5" font-weight="500" fill="#0F172A">Frontiers in Neuroscience</text>
+<rect x="734.0" y="250.0" width="62.0" height="15" rx="2" fill="#1D4ED8" />
+<rect x="797.0" y="250.0" width="41.3" height="15" rx="2" fill="#D97706" />
+<text x="845.3" y="261.0" font-size="11.5" font-weight="700" fill="#334155">5</text>
+<text x="724" y="289.0" text-anchor="end" font-size="11.5" font-weight="500" fill="#0F172A">PLOS ONE</text>
+<rect x="734.0" y="278.0" width="62.0" height="15" rx="2" fill="#1D4ED8" />
+<rect x="797.0" y="278.0" width="20.7" height="15" rx="2" fill="#C2410C" />
+<text x="824.7" y="289.0" font-size="11.5" font-weight="700" fill="#334155">4</text>
+<text x="724" y="317.0" text-anchor="end" font-size="11.5" font-weight="500" fill="#0F172A">J. NeuroEng. &amp; Rehab. (JNER)</text>
+<rect x="734.0" y="306.0" width="20.7" height="15" rx="2" fill="#1D4ED8" />
+<rect x="755.7" y="306.0" width="20.7" height="15" rx="2" fill="#C2410C" />
+<rect x="777.3" y="306.0" width="41.3" height="15" rx="2" fill="#94A3B8" />
+<text x="825.7" y="317.0" font-size="11.5" font-weight="700" fill="#334155">4</text>
+<text x="724" y="345.0" text-anchor="end" font-size="11.5" font-weight="500" fill="#0F172A">IEEE EMBC Proceedings</text>
+<rect x="734.0" y="334.0" width="20.7" height="15" rx="2" fill="#D97706" />
+<rect x="755.7" y="334.0" width="62.0" height="15" rx="2" fill="#94A3B8" />
+<text x="824.7" y="345.0" font-size="11.5" font-weight="700" fill="#334155">4</text>
+<text x="724" y="373.0" text-anchor="end" font-size="11.5" font-weight="500" fill="#0F172A">Frontiers in Human Neurosci.</text>
+<rect x="734.0" y="362.0" width="62.0" height="15" rx="2" fill="#C2410C" />
+<text x="803.0" y="373.0" font-size="11.5" font-weight="700" fill="#334155">3</text>
+<text x="724" y="401.0" text-anchor="end" font-size="11.5" font-weight="500" fill="#0F172A">Neuropsychologia</text>
+<rect x="734.0" y="390.0" width="41.3" height="15" rx="2" fill="#1D4ED8" />
+<rect x="776.3" y="390.0" width="20.7" height="15" rx="2" fill="#94A3B8" />
+<text x="804.0" y="401.0" font-size="11.5" font-weight="700" fill="#334155">3</text>
+<line x1="28" y1="431" x2="952" y2="431" stroke="#E2E8F0" stroke-width="1" />
+<text x="28" y="451" class="footer">43.3% of papers omit a definition (34) or switch themes internally (18). Venues harmonized.</text>
+<text x="952" y="451" text-anchor="end" class="footer">Zbinden, Lendaro &amp; Ortiz-Catalan (JNER, 2022) · DOI: 10.1186/s12984-022-01006-6</text>
+</svg>

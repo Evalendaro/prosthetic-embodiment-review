@@ -1,0 +1,59 @@
+cff-version: 1.2.0
+title: "Systematic Review Data, Thematic Coding & Visual Explorer: Prosthetic Embodiment"
+message: "If you use this dataset, code, or visualization suite in your research, please cite the Journal of NeuroEngineering and Rehabilitation (2022) article."
+type: dataset
+authors:
+  - given-names: Jan
+    family-names: Zbinden
+    affiliation: "Center for Bionics and Pain Research; Chalmers University of Technology"
+  - given-names: Eva
+    family-names: Lendaro
+    affiliation: "Center for Bionics and Pain Research; Chalmers University of Technology; Massachusetts Institute of Technology"
+    orcid: "https://orcid.org/0000-0001-9545-7633"
+  - given-names: Max
+    family-names: Ortiz-Catalan
+    affiliation: "Center for Bionics and Pain Research; Chalmers University of Technology; Sahlgrenska University Hospital; University of Gothenburg"
+    orcid: "https://orcid.org/0000-0002-6084-3865"
+repository-code: "https://github.com/Evalendaro/prosthetic-embodiment-review"
+url: "https://evalendaro.github.io/prosthetic-embodiment-review/"
+identifiers:
+  - type: doi
+    value: "10.1186/s12984-022-01006-6"
+    description: "Published Open Access article in Journal of NeuroEngineering and Rehabilitation (2022) 19:37"
+  - type: doi
+    value: "10.1186/s12984-022-01102-7"
+    description: "Companion perspective article: A multi-dimensional framework for prosthetic embodiment (JNER 2022, 19:122)"
+license: CC-BY-4.0
+date-released: "2022-03-28"
+keywords:
+  - prosthetic embodiment
+  - systematic review
+  - thematic analysis
+  - body representation
+  - experimental phenomenology
+  - sense of ownership
+  - sense of agency
+  - neuroprosthetics
+  - bionics
+preferred-citation:
+  type: article
+  title: "Prosthetic embodiment: systematic review on definitions, measures, and experimental paradigms"
+  authors:
+    - given-names: Jan
+      family-names: Zbinden
+      affiliation: "Center for Bionics and Pain Research; Department of Electrical Engineering, Chalmers University of Technology, Gothenburg, Sweden"
+    - given-names: Eva
+      family-names: Lendaro
+      affiliation: "Center for Bionics and Pain Research; Department of Electrical Engineering, Chalmers University of Technology, Gothenburg, Sweden"
+      orcid: "https://orcid.org/0000-0001-9545-7633"
+    - given-names: Max
+      family-names: Ortiz-Catalan
+      affiliation: "Center for Bionics and Pain Research; Department of Electrical Engineering, Chalmers University of Technology, Gothenburg, Sweden"
+      orcid: "https://orcid.org/0000-0002-6084-3865"
+  journal: "Journal of NeuroEngineering and Rehabilitation"
+  volume: 19
+  issue: 1
+  start: 37
+  year: 2022
+  month: 3
+  doi: "10.1186/s12984-022-01006-6"

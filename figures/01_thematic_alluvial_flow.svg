@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 520" width="980" height="520" role="img" aria-label="Inductive Thematic Coding Flow: From Systematic Search to Conceptual Themes">
+<defs>
+  <style>
+    text { font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .fig-title { font-size: 18px; font-weight: 700; fill: #0F172A; letter-spacing: -0.015em; }
+    .fig-sub { font-size: 12.5px; font-weight: 400; fill: #64748B; }
+    .sec-head { font-size: 12px; font-weight: 700; fill: #334155; letter-spacing: 0.04em; text-transform: uppercase; }
+    .lbl { font-size: 12px; font-weight: 500; fill: #0F172A; }
+    .lbl-bold { font-size: 12px; font-weight: 700; fill: #0F172A; }
+    .lbl-muted { font-size: 11.5px; font-weight: 500; fill: #64748B; }
+    .num { font-size: 11.5px; font-weight: 600; fill: #334155; }
+    .footer { font-size: 11px; fill: #64748B; }
+  </style>
+</defs>
+<rect x="0.5" y="0.5" width="979" height="519" rx="12" fill="#FFFFFF" stroke="#E2E8F0" />
+<text x="28" y="34" class="fig-title">Inductive Thematic Coding Flow: From Systematic Search to Conceptual Themes</text>
+<text x="28" y="54" class="fig-sub">Braun &amp; Clarke coding across 120 reviewed papers and 125 extracted definitions (Additional files 1 &amp; 2)</text>
+<line x1="28" y1="68" x2="952" y2="68" stroke="#E2E8F0" stroke-width="1" />
+<rect x="28.0" y="80" width="174" height="52" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1" />
+<text x="39.0" y="100" font-size="13.5" font-weight="700" fill="#0F172A">351</text>
+<text x="192.0" y="100" text-anchor="end" font-size="10.8" font-weight="600" fill="#334155">Database hits</text>
+<text x="39.0" y="119" font-size="10.2" fill="#64748B">PubMed 95 · Scopus 199 · WoS 57</text>
+<text x="205.0" y="111" font-size="12" font-weight="700" fill="#64748B">→</text>
+<rect x="215.5" y="80" width="174" height="52" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1" />
+<text x="226.5" y="100" font-size="13.5" font-weight="700" fill="#0F172A">245</text>
+<text x="379.5" y="100" text-anchor="end" font-size="10.8" font-weight="600" fill="#334155">Unique records</text>
+<text x="226.5" y="119" font-size="10.2" fill="#64748B">Merged &amp; deduplicated</text>
+<text x="392.5" y="111" font-size="12" font-weight="700" fill="#64748B">→</text>
+<rect x="403.0" y="80" width="174" height="52" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1" />
+<text x="414.0" y="100" font-size="13.5" font-weight="700" fill="#0F172A">120</text>
+<text x="567.0" y="100" text-anchor="end" font-size="10.8" font-weight="600" fill="#334155">Full-text papers</text>
+<text x="414.0" y="119" font-size="10.2" fill="#64748B">104 database + 16 manual</text>
+<text x="580.0" y="111" font-size="12" font-weight="700" fill="#64748B">→</text>
+<rect x="590.5" y="80" width="174" height="52" rx="8" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1" />
+<text x="601.5" y="100" font-size="13.5" font-weight="700" fill="#475569">34</text>
+<text x="754.5" y="100" text-anchor="end" font-size="10.8" font-weight="600" fill="#334155">Undefined (28.3%)</text>
+<text x="601.5" y="119" font-size="10.2" fill="#64748B">Use term without defining it</text>
+<text x="767.5" y="111" font-size="12" font-weight="700" fill="#64748B">→</text>
+<rect x="778.0" y="80" width="174" height="52" rx="8" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="1" />
+<text x="789.0" y="100" font-size="13.5" font-weight="700" fill="#1D4ED8">125 defs</text>
+<text x="942.0" y="100" text-anchor="end" font-size="10.8" font-weight="600" fill="#334155">From 86 papers</text>
+<text x="789.0" y="119" font-size="10.2" fill="#64748B">Coded into 3 themes</text>
+<text x="173.0" y="158" text-anchor="middle" class="sec-head">1. Search Source (n = 125)</text>
+<text x="433.0" y="158" text-anchor="middle" class="sec-head">2. Derived Theme</text>
+<text x="683.0" y="158" text-anchor="middle" class="sec-head">3. 1st-Order Code Clusters</text>
+<path d="M 181.0,172.0 C 303.0,172.0 303.0,172.0 425.0,172.0 L 425.0,287.8 C 303.0,287.8 303.0,294.2 181.0,294.2 Z" fill="#1D4ED8" fill-opacity="0.26" />
+<path d="M 181.0,294.2 C 303.0,294.2 303.0,332.3 425.0,332.3 L 425.0,417.6 C 303.0,417.6 303.0,384.3 181.0,384.3 Z" fill="#C2410C" fill-opacity="0.26" />
+<path d="M 181.0,384.3 C 303.0,384.3 303.0,447.8 425.0,447.8 L 425.0,458.0 C 303.0,458.0 303.0,395.0 181.0,395.0 Z" fill="#0F766E" fill-opacity="0.26" />
+<path d="M 181.0,413.0 C 303.0,413.0 303.0,287.8 425.0,287.8 L 425.0,316.3 C 303.0,316.3 303.0,443.0 181.0,443.0 Z" fill="#1D4ED8" fill-opacity="0.26" />
+<path d="M 181.0,443.0 C 303.0,443.0 303.0,417.6 425.0,417.6 L 425.0,431.8 C 303.0,431.8 303.0,458.0 181.0,458.0 Z" fill="#C2410C" fill-opacity="0.26" />
+<path d="M 441.0,172.0 C 558.0,172.0 558.0,172.0 675.0,172.0 L 675.0,232.7 C 558.0,232.7 558.0,239.1 441.0,239.1 Z" fill="#1D4ED8" fill-opacity="0.3" />
+<path d="M 441.0,239.1 C 558.0,239.1 558.0,239.7 675.0,239.7 L 675.0,267.3 C 558.0,267.3 558.0,269.5 441.0,269.5 Z" fill="#1D4ED8" fill-opacity="0.3" />
+<path d="M 441.0,269.5 C 558.0,269.5 558.0,274.3 675.0,274.3 L 675.0,294.6 C 558.0,294.6 558.0,291.9 441.0,291.9 Z" fill="#1D4ED8" fill-opacity="0.3" />
+<path d="M 441.0,291.9 C 558.0,291.9 558.0,301.6 675.0,301.6 L 675.0,323.6 C 558.0,323.6 558.0,316.3 441.0,316.3 Z" fill="#1D4ED8" fill-opacity="0.3" />
+<path d="M 441.0,332.3 C 558.0,332.3 558.0,330.6 675.0,330.6 L 675.0,373.0 C 558.0,373.0 558.0,379.0 441.0,379.0 Z" fill="#C2410C" fill-opacity="0.3" />
+<path d="M 441.0,379.0 C 558.0,379.0 558.0,380.0 675.0,380.0 L 675.0,400.2 C 558.0,400.2 558.0,401.4 441.0,401.4 Z" fill="#C2410C" fill-opacity="0.3" />
+<path d="M 441.0,401.4 C 558.0,401.4 558.0,407.2 675.0,407.2 L 675.0,425.6 C 558.0,425.6 558.0,421.7 441.0,421.7 Z" fill="#C2410C" fill-opacity="0.3" />
+<path d="M 441.0,421.7 C 558.0,421.7 558.0,432.6 675.0,432.6 L 675.0,441.8 C 558.0,441.8 558.0,431.8 441.0,431.8 Z" fill="#C2410C" fill-opacity="0.3" />
+<path d="M 441.0,447.8 C 558.0,447.8 558.0,448.8 675.0,448.8 L 675.0,458.0 C 558.0,458.0 558.0,458.0 441.0,458.0 Z" fill="#0F766E" fill-opacity="0.3" />
+<rect x="165" y="172.0" width="16" height="223.0" rx="3" fill="#334155" />
+<text x="155" y="280.5" text-anchor="end" class="lbl-bold">Database search</text>
+<text x="155" y="296.5" text-anchor="end" class="lbl-muted">104 defs (83.2%)</text>
+<rect x="165" y="413.0" width="16" height="45.0" rx="3" fill="#64748B" />
+<text x="155" y="432.5" text-anchor="end" class="lbl-bold">Manual search</text>
+<text x="155" y="448.5" text-anchor="end" class="lbl-muted">21 defs (16.8%)</text>
+<rect x="425" y="172.0" width="16" height="144.3" rx="3" fill="#1D4ED8" />
+<text x="411" y="242.1" text-anchor="end" font-size="12" font-weight="700" fill="#1D4ED8">Experimental Phenomenology</text>
+<text x="411" y="257.1" text-anchor="end" class="lbl-muted">71 (56.8%)</text>
+<rect x="425" y="332.3" width="16" height="99.6" rx="3" fill="#C2410C" />
+<text x="411" y="380.1" text-anchor="end" font-size="12" font-weight="700" fill="#C2410C">Body Representation</text>
+<text x="411" y="395.1" text-anchor="end" class="lbl-muted">49 (39.2%)</text>
+<rect x="425" y="447.8" width="16" height="10.2" rx="3" fill="#0F766E" />
+<text x="411" y="450.9" text-anchor="end" font-size="12" font-weight="700" fill="#0F766E">Mixed</text>
+<text x="411" y="465.9" text-anchor="end" class="lbl-muted">5 (4.0%)</text>
+<rect x="675" y="172.0" width="16" height="60.7" rx="3" fill="#1D4ED8" />
+<text x="701" y="206.4" class="lbl">Device felt as part of body / real limb <tspan font-weight="700" fill="#1D4ED8">(33)</tspan></text>
+<rect x="675" y="239.7" width="16" height="27.6" rx="3" fill="#1D4ED8" />
+<text x="701" y="257.5" class="lbl">Ownership, agency &amp; subcomponents <tspan font-weight="700" fill="#1D4ED8">(15)</tspan></text>
+<rect x="675" y="274.3" width="16" height="20.2" rx="3" fill="#1D4ED8" />
+<text x="701" y="288.4" class="lbl">Self-attribution &amp; extension of self <tspan font-weight="700" fill="#1D4ED8">(11)</tspan></text>
+<rect x="675" y="301.6" width="16" height="22.1" rx="3" fill="#1D4ED8" />
+<text x="701" y="316.6" class="lbl">General bodily awareness &amp; experience <tspan font-weight="700" fill="#1D4ED8">(12)</tspan></text>
+<rect x="675" y="330.6" width="16" height="42.3" rx="3" fill="#C2410C" />
+<text x="701" y="355.8" class="lbl">Inclusion in body schema <tspan font-weight="700" fill="#C2410C">(23)</tspan></text>
+<rect x="675" y="380.0" width="16" height="20.2" rx="3" fill="#C2410C" />
+<text x="701" y="394.1" class="lbl">Inclusion in body representation(s) <tspan font-weight="700" fill="#C2410C">(11)</tspan></text>
+<rect x="675" y="407.2" width="16" height="18.4" rx="3" fill="#C2410C" />
+<text x="701" y="420.4" class="lbl">Exploitation of native neural resources <tspan font-weight="700" fill="#C2410C">(10)</tspan></text>
+<rect x="675" y="432.6" width="16" height="9.2" rx="3" fill="#C2410C" />
+<text x="701" y="441.2" class="lbl">Inclusion in body image <tspan font-weight="700" fill="#C2410C">(5)</tspan></text>
+<rect x="675" y="448.8" width="16" height="9.2" rx="3" fill="#0F766E" />
+<text x="701" y="457.4" class="lbl">Felt inclusion in body schema / rep. <tspan font-weight="700" fill="#0F766E">(5)</tspan></text>
+<line x1="28" y1="486" x2="952" y2="486" stroke="#E2E8F0" stroke-width="1" />
+<text x="28" y="506" class="footer">Alluvial mass reflects all n = 125 verbatim definitions coded in Additional file 2 (MOESM2).</text>
+<text x="952" y="506" text-anchor="end" class="footer">Zbinden, Lendaro &amp; Ortiz-Catalan (JNER, 2022) · DOI: 10.1186/s12984-022-01006-6</text>
+</svg>

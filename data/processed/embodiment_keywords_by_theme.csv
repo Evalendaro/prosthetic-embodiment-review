@@ -1,0 +1,17 @@
+keyword,lexical_group,total_defs,phenomenology_count,body_representation_count,mixed_count,phenomenology_pct,body_representation_pct,log2_odds_phen_vs_body
+ownership,Phenomenology,14,14,0,0,19.7,0.0,4.33
+experience / -ing,Phenomenology,13,13,0,0,18.3,0.0,4.23
+agency,Phenomenology,7,7,0,0,9.9,0.0,3.38
+feel / feeling,Phenomenology,21,17,2,2,23.9,4.1,2.28
+sense of …,Phenomenology,16,14,2,0,19.7,4.1,2.01
+perceive / percept,Phenomenology,19,14,2,3,19.7,4.1,2.01
+part of body / self,Phenomenology,12,9,3,0,12.7,6.1,0.91
+self,Phenomenology,20,15,5,0,21.1,10.2,0.97
+control,Bridging,9,6,3,0,8.5,6.1,0.37
+tool,Bridging,13,7,6,0,9.9,12.2,-0.32
+incorporate / -ion,Body representation,18,5,12,1,7.0,24.5,-1.71
+integrate / -ion,Body representation,19,4,13,2,5.6,26.5,-2.11
+neural / brain,Body representation,9,1,7,1,1.4,14.3,-2.85
+body schema,Body representation,27,1,23,3,1.4,46.9,-4.5
+body representation,Body representation,8,0,7,1,0.0,14.3,-4.43
+body image,Body representation,5,0,5,0,0.0,10.2,-3.99

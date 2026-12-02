@@ -1,0 +1,14 @@
+review_stage,metric,count,notes
+Review 1 (Definitions),PubMed records,95,Search date: 2021-10-19
+Review 1 (Definitions),Scopus records,199,Search date: 2021-10-19
+Review 1 (Definitions),Web of Science records,57,Search date: 2021-10-19
+Review 1 (Definitions),Unique merged records,245,Additional file 1 (MOESM1)
+Review 1 (Definitions),Accepted after title screening,131,114 rejected
+Review 1 (Definitions),Accepted after abstract screening,107,24 rejected
+Review 1 (Definitions),Excluded (full-text inaccessible),3,Additional file 2 (MOESM2)
+Review 1 (Definitions),Manually added from reading,16,Additional file 2 (MOESM2)
+Review 1 (Definitions),Total analyzed papers,120,104 database + 16 manual
+Review 1 (Definitions),Papers with no definition (N.A.),34,28.3% of analyzed papers
+Review 1 (Definitions),Papers defining embodiment,86,71.7% of analyzed papers
+Review 1 (Definitions),Total extracted definitions,125,29 papers contain 2–4 definitions
+Review 2 (Measures),Total included studies,98,Additional file 4 (MOESM4)

@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prosthetic Embodiment — Systematic Review &amp; Thematic Coding Explorer (JNER 2022)</title>
+  <meta name="description" content="Interactive explorer of the systematic review, Braun &amp; Clarke thematic coding (120 papers, 125 definitions), keyword analysis, and ownership &amp; agency measures from Zbinden, Lendaro &amp; Ortiz-Catalan (JNER, 2022)." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,500;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="masthead">
+    <div class="wrap">
+      <div class="masthead-kicker">
+        <span>Journal of NeuroEngineering and Rehabilitation · 2022 · 19:37</span>
+        <span class="sep">/</span>
+        <span>Open Science Companion Explorer</span>
+      </div>
+      <h1>Prosthetic Embodiment: Systematic Review on Definitions, Measures, and Experimental Paradigms</h1>
+      <p class="masthead-authors">
+        <strong>Jan Zbinden*</strong>, <strong>Eva Lendaro*</strong>, and <strong>Max Ortiz-Catalan</strong>
+        <span style="color: var(--ink-muted);">(*contributed equally · CC-BY 4.0)</span>
+      </p>
+      <div class="masthead-links">
+        <a class="link-btn primary" href="https://doi.org/10.1186/s12984-022-01006-6" target="_blank" rel="noopener">Published Article (JNER)</a>
+        <a class="link-btn" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8962549/" target="_blank" rel="noopener">Open Access Full Text (PMC)</a>
+        <a class="link-btn" href="https://doi.org/10.1186/s12984-022-01102-7" target="_blank" rel="noopener">Companion Framework Paper (19:122)</a>
+        <a class="link-btn" href="https://github.com/Evalendaro/prosthetic-embodiment-review" target="_blank" rel="noopener">GitHub Repo &amp; Raw Excel Files</a>
+      </div>
+
+      <div class="kpi-strip" id="kpi-strip" aria-label="Review headline metrics">
+        <div class="kpi-item">
+          <div class="kpi-num">120</div>
+          <div class="kpi-label">Papers Analyzed</div>
+          <div class="kpi-sub">104 database + 16 manual</div>
+        </div>
+        <div class="kpi-item">
+          <div class="kpi-num phen">71 <span style="font-size:13px;font-weight:500;">(56.8%)</span></div>
+          <div class="kpi-label">Phenomenology Defs</div>
+          <div class="kpi-sub">Of 125 coded definitions</div>
+        </div>
+        <div class="kpi-item">
+          <div class="kpi-num body">49 <span style="font-size:13px;font-weight:500;">(39.2%)</span></div>
+          <div class="kpi-label">Body Representation</div>
+          <div class="kpi-sub">Plus 5 Mixed (4.0%)</div>
+        </div>
+        <div class="kpi-item">
+          <div class="kpi-num undef">34 <span style="font-size:13px;font-weight:500;">(28.3%)</span></div>
+          <div class="kpi-label">Undefined (N.A.)</div>
+          <div class="kpi-sub">Use term without defining</div>
+        </div>
+        <div class="kpi-item">
+          <div class="kpi-num multi">18 <span style="font-size:13px;font-weight:500;">(15.0%)</span></div>
+          <div class="kpi-label">Multi-Theme Papers</div>
+          <div class="kpi-sub">Switch themes in 1 paper</div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <nav class="nav-bar" aria-label="Explorer sections">
+    <div class="wrap">
+      <div class="nav-tabs" role="tablist">
+        <button class="nav-tab" id="tab-btn-explorer" role="tab" aria-selected="true" aria-controls="section-explorer">
+          Definitions &amp; Coding <span class="tab-count">125</span>
+        </button>
+        <button class="nav-tab" id="tab-btn-visuals" role="tab" aria-selected="false" aria-controls="section-visuals">
+          Keywords &amp; Visuals <span class="tab-count">5 figs</span>
+        </button>
+        <button class="nav-tab" id="tab-btn-measures" role="tab" aria-selected="false" aria-controls="section-measures">
+          Ownership &amp; Agency Measures <span class="tab-count">98</span>
+        </button>
+        <button class="nav-tab" id="tab-btn-methods" role="tab" aria-selected="false" aria-controls="section-methods">
+          Protocol &amp; Citation
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <main class="wrap">
+    <!-- SECTION 1: DEFINITIONS & CODING EXPLORER -->
+    <section id="section-explorer" class="panel-section active" role="tabpanel" aria-labelledby="tab-btn-explorer">
+      <div class="section-intro">
+        <div>
+          <h2>Thematic Coding &amp; Definitions Explorer</h2>
+          <p>Search verbatim embodiment definitions, Braun &amp; Clarke first- and second-order codes, and paper-level thematic consistency from Additional file 2 (MOESM2). Click any entry to inspect the full record.</p>
+        </div>
+        <div class="segmented" role="group" aria-label="Record granularity">
+          <button class="seg-btn active" id="view-defs" type="button">Definitions (125)</button>
+          <button class="seg-btn" id="view-papers" type="button">Papers (120)</button>
+        </div>
+      </div>
+
+      <div class="controls-card">
+        <div class="controls-row">
+          <div class="search-wrap">
+            <input id="def-search" class="search-input" type="search" placeholder="Search definitions, 1st-order codes, authors, titles, journals, or DOIs…" aria-label="Search definitions and papers" />
+            <button id="def-search-clear" class="clear-btn" type="button" aria-label="Clear search">&times;</button>
+          </div>
+          <select id="def-source" class="select-ctrl" aria-label="Filter by search source">
+            <option value="all">All sources</option>
+            <option value="Systematic database search">Database search (104 papers)</option>
+            <option value="Manual citation search">Manual search (16 papers)</option>
+          </select>
+          <select id="def-year" class="select-ctrl" aria-label="Filter by publication year">
+            <option value="all">All years (2004–2021)</option>
+          </select>
+          <select id="def-sort" class="select-ctrl" aria-label="Sort results">
+            <option value="year-desc">Year (newest first)</option>
+            <option value="year-asc">Year (oldest first)</option>
+            <option value="author-asc">Author (A–Z)</option>
+            <option value="defs-desc">Definitions per paper (high–low)</option>
+          </select>
+        </div>
+
+        <div class="controls-row">
+          <div class="chip-group" id="theme-chips" role="group" aria-label="Filter by theme"></div>
+        </div>
+
+        <div class="controls-row">
+          <div class="chip-group" id="keyword-chips" role="group" aria-label="Quick filter by diagnostic keyword"></div>
+        </div>
+      </div>
+
+      <div class="results-bar">
+        <div id="def-results-count">Showing <strong>125</strong> definitions</div>
+        <div style="display:flex;gap:8px;align-items:center;">
+          <button id="reset-filters" class="btn-outline" type="button">Reset filters</button>
+          <button id="export-defs-csv" class="btn-outline" type="button">Download filtered CSV</button>
+        </div>
+      </div>
+
+      <div class="table-shell" id="def-list" aria-live="polite"></div>
+    </section>
+
+    <!-- SECTION 2: KEYWORDS & VISUAL SYNTHESIS -->
+    <section id="section-visuals" class="panel-section" role="tabpanel" aria-labelledby="tab-btn-visuals">
+      <div class="section-intro">
+        <div>
+          <h2>Keywords, Taxonomy &amp; Temporal Visuals</h2>
+          <p>Interactive charts coupled to the full dataset alongside downloadable publication-grade vector SVGs generated by <code>scripts/build_all.py</code>.</p>
+        </div>
+      </div>
+
+      <div class="visual-stack">
+        <!-- Interactive Keyword Divergence -->
+        <article class="viz-card">
+          <div class="viz-card-head">
+            <div>
+              <h3>Diagnostic Lexical Fingerprint (Click Any Term to Filter Definitions)</h3>
+              <p>Occurrences across 125 verbatim definitions ordered by log₂ odds ratio. Gold rows highlight bridging vocabulary shared across both frameworks.</p>
+            </div>
+            <a class="btn-outline" href="figures/02_keyword_divergence.svg" download="02_keyword_divergence.svg">Download SVG</a>
+          </div>
+          <div id="interactive-kw-chart" class="kw-chart"></div>
+        </article>
+
+        <!-- Interactive Temporal Chart -->
+        <article class="viz-card">
+          <div class="viz-card-head">
+            <div>
+              <h3>Temporal Evolution &amp; Post-2014 Rise of Undefined Usage (Click Any Year)</h3>
+              <p>Zero reviewed papers omitted a definition before 2014; from 2014–2021, 34 of 106 papers (32.1%) invoke "embodiment" without defining it.</p>
+            </div>
+            <a class="btn-outline" href="figures/03_temporal_evolution.svg" download="03_temporal_evolution.svg">Download SVG</a>
+          </div>
+          <div id="interactive-timeline"></div>
+        </article>
+
+        <!-- Static High-Res SVG: Alluvial Flow -->
+        <article class="viz-card">
+          <div class="viz-card-head">
+            <div>
+              <h3>Inductive Thematic Coding Alluvial Flow</h3>
+              <p>From systematic database screening (Additional file 1) to derived themes and first-order conceptual clusters (Additional file 2).</p>
+            </div>
+            <a class="btn-outline" href="figures/01_thematic_alluvial_flow.svg" download="01_thematic_alluvial_flow.svg">Download SVG</a>
+          </div>
+          <img class="svg-figure-img" src="figures/01_thematic_alluvial_flow.svg" alt="Alluvial flow diagram of Braun and Clarke thematic analysis across 125 definitions" loading="lazy" />
+        </article>
+
+        <!-- Static High-Res SVG: Consistency & Journals -->
+        <article class="viz-card">
+          <div class="viz-card-head">
+            <div>
+              <h3>Within-Paper Consistency &amp; Top Publication Venues</h3>
+              <p>43.3% of reviewed articles either omit a definition (34) or adopt multiple theoretical themes inside the same paper (18).</p>
+            </div>
+            <a class="btn-outline" href="figures/04_paper_consistency_and_journals.svg" download="04_paper_consistency_and_journals.svg">Download SVG</a>
+          </div>
+          <img class="svg-figure-img" src="figures/04_paper_consistency_and_journals.svg" alt="Paper-level consistency and top 10 publication venues by theme" loading="lazy" />
+        </article>
+      </div>
+    </section>
+
+    <!-- SECTION 3: OWNERSHIP & AGENCY MEASURES (MOESM4) -->
+    <section id="section-measures" class="panel-section" role="tabpanel" aria-labelledby="tab-btn-measures">
+      <div class="section-intro">
+        <div>
+          <h2>Companion Systematic Review: Ownership &amp; Agency Measures (N = 98)</h2>
+          <p>Experimental paradigms, study populations (Able-bodied <code>AB</code>, Amputation without prosthesis <code>LAnP</code>, Amputation with prosthesis <code>LAwP</code>), and measures from Additional file 4 (MOESM4).</p>
+        </div>
+        <a class="btn-outline" href="figures/05_measures_and_paradigms.svg" download="05_measures_and_paradigms.svg">Download Measures SVG</a>
+      </div>
+
+      <article class="viz-card" style="margin-bottom:18px;">
+        <div class="viz-card-head">
+          <div>
+            <h3>Clinically Viable Measures by Study Population (Table 2 · Click to Filter Studies)</h3>
+            <p>
+              <span style="display:inline-flex;align-items:center;gap:5px;margin-right:12px;"><span style="width:10px;height:10px;border-radius:2px;background:#94a3b8;display:inline-block;"></span>Able-bodied (AB)</span>
+              <span style="display:inline-flex;align-items:center;gap:5px;margin-right:12px;"><span style="width:10px;height:10px;border-radius:2px;background:#d97706;display:inline-block;"></span>Amputation w/o prosthesis (LAnP)</span>
+              <span style="display:inline-flex;align-items:center;gap:5px;"><span style="width:10px;height:10px;border-radius:2px;background:#0f766e;display:inline-block;"></span>Amputation w/ prosthesis (LAwP)</span>
+            </p>
+          </div>
+        </div>
+        <div id="clinical-measures-bars" class="cm-list"></div>
+      </article>
+
+      <div class="controls-card">
+        <div class="controls-row">
+          <div class="search-wrap">
+            <input id="oa-search" class="search-input" type="search" placeholder="Search 98 ownership &amp; agency studies by title, author, paradigm, or measure…" aria-label="Search ownership and agency studies" />
+            <button id="oa-search-clear" class="clear-btn" type="button" aria-label="Clear studies search">&times;</button>
+          </div>
+          <select id="oa-paradigm" class="select-ctrl" aria-label="Filter by paradigm">
+            <option value="all">All paradigms (98)</option>
+            <option value="Rubber Hand Illusion (RHI)">Rubber Hand Illusion (61)</option>
+            <option value="Prosthetics in the Loop">Prosthetics in the Loop (28)</option>
+            <option value="Interviews & Questionnaires">Interviews &amp; Questionnaires (9)</option>
+          </select>
+          <select id="oa-pop" class="select-ctrl" aria-label="Filter by study population">
+            <option value="all">All populations</option>
+            <option value="lawp">Includes prosthesis wearers (LAwP)</option>
+            <option value="lanp">Includes amputees w/o prosthesis (LAnP)</option>
+            <option value="ab-only">Able-bodied only (AB)</option>
+          </select>
+          <select id="oa-modality" class="select-ctrl" aria-label="Filter by modality">
+            <option value="all">All modalities</option>
+            <option value="Explicit ownership">Explicit ownership</option>
+            <option value="Implicit ownership">Implicit ownership</option>
+            <option value="Explicit agency">Explicit agency</option>
+            <option value="Implicit agency">Implicit agency</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="results-bar">
+        <div id="oa-results-count">Showing <strong>98</strong> studies</div>
+        <div style="display:flex;gap:8px;">
+          <button id="oa-reset" class="btn-outline" type="button">Reset filters</button>
+          <button id="export-oa-csv" class="btn-outline" type="button">Download studies CSV</button>
+        </div>
+      </div>
+
+      <div class="table-shell" style="overflow-x:auto;">
+        <table class="measures-table">
+          <thead>
+            <tr>
+              <th style="width:70px;">Year</th>
+              <th>Study &amp; Authors</th>
+              <th style="width:210px;">Paradigm</th>
+              <th style="width:185px;">Study Population</th>
+              <th style="width:240px;">Reported Measures</th>
+            </tr>
+          </thead>
+          <tbody id="oa-tbody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- SECTION 4: PROTOCOL & CITATION -->
+    <section id="section-methods" class="panel-section" role="tabpanel" aria-labelledby="tab-btn-methods">
+      <div class="section-intro">
+        <div>
+          <h2>Systematic Search Protocol &amp; Citation</h2>
+          <p>Exact search strings executed across Scopus, PubMed, and Web of Science, Braun &amp; Clarke inductive coding steps, and citation metadata.</p>
+        </div>
+      </div>
+
+      <div class="two-col">
+        <article class="viz-card">
+          <h3 style="font-family:var(--font-serif);margin:0 0 8px;">Search 1: Embodiment Definitions (Oct 19, 2021)</h3>
+          <p style="font-size:13px;color:var(--ink-muted);margin:0 0 10px;">Resulted in 351 raw hits → 245 unique merged records (MOESM1) → 120 full-text papers analyzed &amp; 125 coded definitions (MOESM2).</p>
+
+          <strong style="font-size:12px;">Scopus (n = 199)</strong>
+          <div class="code-block">TITLE-ABS-KEY(embodiment) AND TITLE-ABS-KEY(artificial lim* OR prosthet*)<button class="copy-btn" data-copy="TITLE-ABS-KEY(embodiment) AND TITLE-ABS-KEY(artificial lim* OR prosthet*)">Copy</button></div>
+
+          <strong style="font-size:12px;">PubMed (n = 95)</strong>
+          <div class="code-block">(embodiment[Title/Abstract]) AND ((artificial lim*[Text Word] OR prosthet*)[Text Word])<button class="copy-btn" data-copy="(embodiment[Title/Abstract]) AND ((artificial lim*[Text Word] OR prosthet*)[Text Word])">Copy</button></div>
+
+          <strong style="font-size:12px;">Web of Science (n = 57)</strong>
+          <div class="code-block">TS = (embodiment AND (artificial lim* OR prosthet*)) AND AK = (embodiment OR prosthet*) AND AB = (embodiment)<button class="copy-btn" data-copy="TS = (embodiment AND (artificial lim* OR prosthet*)) AND AK = (embodiment OR prosthet*) AND AB = (embodiment)">Copy</button></div>
+        </article>
+
+        <article class="viz-card">
+          <h3 style="font-family:var(--font-serif);margin:0 0 8px;">Search 2: Ownership &amp; Agency Measures (Oct 26, 2021)</h3>
+          <p style="font-size:13px;color:var(--ink-muted);margin:0 0 10px;">Merged with Search 1 results (MOESM3) → 98 experimental studies tabulated across paradigms &amp; measures (MOESM4).</p>
+
+          <strong style="font-size:12px;">Scopus (n = 331)</strong>
+          <div class="code-block">TITLE-ABS-KEY((ownership OR agency) AND (artificial AND lim* OR prosthet*)) AND (LIMIT-TO(SUBJAREA, "ENGI") OR LIMIT-TO(SUBJAREA, "MEDI"))<button class="copy-btn" data-copy='TITLE-ABS-KEY((ownership OR agency) AND (artificial AND lim* OR prosthet*)) AND (LIMIT-TO(SUBJAREA, "ENGI") OR LIMIT-TO(SUBJAREA, "MEDI"))'>Copy</button></div>
+
+          <strong style="font-size:12px;">PubMed (n = 117)</strong>
+          <div class="code-block">(ownership[Title/Abstract] OR agency[Title/Abstract]) AND (artificial lim*[Text Word] OR prosthet*[Text Word])<button class="copy-btn" data-copy="(ownership[Title/Abstract] OR agency[Title/Abstract]) AND (artificial lim*[Text Word] OR prosthet*[Text Word])">Copy</button></div>
+
+          <strong style="font-size:12px;">Web of Science (n = 274)</strong>
+          <div class="code-block">TS = ((ownership OR agency) AND (artificial lim* OR prostet*)) AND AK = ((ownership OR agency) AND (artificial lim* OR prosthet*)) AND AB = ((ownership OR agency) AND (artificial lim* OR prosthet*))<button class="copy-btn" data-copy="TS = ((ownership OR agency) AND (artificial lim* OR prostet*)) AND AK = ((ownership OR agency) AND (artificial lim* OR prosthet*)) AND AB = ((ownership OR agency) AND (artificial lim* OR prosthet*))">Copy</button></div>
+        </article>
+      </div>
+
+      <article class="viz-card" style="margin-top:18px;">
+        <h3 style="font-family:var(--font-serif);margin:0 0 8px;">How to Cite This Review &amp; Dataset</h3>
+        <p style="font-size:13.5px;color:var(--ink-secondary);margin:0 0 12px;">
+          Zbinden, J.*, Lendaro, E.*, &amp; Ortiz-Catalan, M. (2022). Prosthetic embodiment: systematic review on definitions, measures, and experimental paradigms. <em>Journal of NeuroEngineering and Rehabilitation</em>, 19(1), 37.
+          <a href="https://doi.org/10.1186/s12984-022-01006-6" target="_blank" rel="noopener">https://doi.org/10.1186/s12984-022-01006-6</a>
+        </p>
+
+        <strong style="font-size:12px;">BibTeX</strong>
+        <div class="code-block">@article{zbinden2022prosthetic,
+  title   = {Prosthetic embodiment: systematic review on definitions, measures, and experimental paradigms},
+  author  = {Zbinden, Jan and Lendaro, Eva and Ortiz-Catalan, Max},
+  journal = {Journal of NeuroEngineering and Rehabilitation},
+  volume  = {19},
+  number  = {1},
+  pages   = {37},
+  year    = {2022},
+  doi     = {10.1186/s12984-022-01006-6}
+}<button class="copy-btn" data-copy="@article{zbinden2022prosthetic,&#10;  title   = {Prosthetic embodiment: systematic review on definitions, measures, and experimental paradigms},&#10;  author  = {Zbinden, Jan and Lendaro, Eva and Ortiz-Catalan, Max},&#10;  journal = {Journal of NeuroEngineering and Rehabilitation},&#10;  volume  = {19},&#10;  number  = {1},&#10;  pages   = {37},&#10;  year    = {2022},&#10;  doi     = {10.1186/s12984-022-01006-6}&#10;}">Copy</button></div>
+
+        <p style="font-size:13px;color:var(--ink-muted);margin:10px 0 0;">
+          <strong>Companion Perspective Article:</strong> Zbinden, J.*, Lendaro, E.*, &amp; Ortiz-Catalan, M. (2022). <em>A multi-dimensional framework for prosthetic embodiment: a perspective for translational research.</em> JNER, 19:122.
+          <a href="https://doi.org/10.1186/s12984-022-01102-7" target="_blank" rel="noopener">doi:10.1186/s12984-022-01102-7</a>
+        </p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>Source data mirrored verbatim from Springer Open Access supplementary files (MOESM1–MOESM4) under <strong>CC-BY 4.0</strong>.</span>
+      <span><a href="https://github.com/Evalendaro/prosthetic-embodiment-review" target="_blank" rel="noopener">Evalendaro/prosthetic-embodiment-review</a></span>
+    </div>
+  </footer>
+
+  <!-- Slide-over Paper Detail Drawer -->
+  <div id="paper-drawer-backdrop" class="drawer-backdrop" role="dialog" aria-modal="true" aria-labelledby="drawer-title">
+    <div class="drawer">
+      <div class="drawer-head">
+        <div>
+          <div id="drawer-kicker" class="mono-id"></div>
+          <h3 id="drawer-title"></h3>
+        </div>
+        <button id="drawer-close" class="drawer-close" type="button" aria-label="Close detail panel">&times;</button>
+      </div>
+      <div id="drawer-body" class="drawer-body"></div>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
