@@ -1,25 +1,25 @@
-# Prosthetic Embodiment: Systematic Review on Definitions, Keywords, and Measures
+# Prosthetic Embodiment Explorer: Definitions, Keywords & Visuals
 
-[![JNER 2022](https://img.shields.io/badge/JNER%20%282022%29-10.1186%2Fs12984--022--01006--6-1d4ed8)](https://doi.org/10.1186/s12984-022-01006-6)
+[![Interactive Explorer](https://img.shields.io/badge/Interactive%20Explorer-GitHub%20Pages-111827)](https://evalendaro.github.io/prosthetic-embodiment-review/)
+[![Data Source: JNER 2022](https://img.shields.io/badge/Data%20Source-10.1186%2Fs12984--022--01006--6-1d4ed8)](https://doi.org/10.1186/s12984-022-01006-6)
 [![PMC Open Access](https://img.shields.io/badge/PMC-PMC8962549-0f766e)](https://pmc.ncbi.nlm.nih.gov/articles/PMC8962549/)
 [![Companion Paper](https://img.shields.io/badge/Companion%20Framework-10.1186%2Fs12984--022--01102--7-c2410c)](https://doi.org/10.1186/s12984-022-01102-7)
-[![Interactive Explorer](https://img.shields.io/badge/Interactive%20Explorer-GitHub%20Pages-111827)](https://evalendaro.github.io/prosthetic-embodiment-review/)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE)
 
-## Project Hub
+## Overview
 
-This repository makes the supplementary datasets, **Braun & Clarke inductive thematic coding**, keyword analysis, and experimental measure matrices from **Zbinden\*, Lendaro\*, & Ortiz-Catalan (*Journal of NeuroEngineering and Rehabilitation*, 2022)** openly inspectable, visual, and reproducible:
+An independent data visualization, lexical analysis, and interactive web explorer created by **Eva Lendaro**, built on the open-access supplementary systematic review data from *Zbinden, Lendaro & Ortiz-Catalan (Journal of NeuroEngineering and Rehabilitation, 2022)* ([doi:10.1186/s12984-022-01006-6](https://doi.org/10.1186/s12984-022-01006-6)).
 
 | Resource | Description | Link |
 | :--- | :--- | :--- |
-| **Published Article (2022)** | *Journal of NeuroEngineering and Rehabilitation*, 19:37 — Open Access (CC-BY 4.0) | [doi:10.1186/s12984-022-01006-6](https://doi.org/10.1186/s12984-022-01006-6) · [PMID 35346251](https://pubmed.ncbi.nlm.nih.gov/35346251/) · [PMC8962549](https://pmc.ncbi.nlm.nih.gov/articles/PMC8962549/) |
 | **Interactive Web Explorer** | Searchable definitions, keyword filter chips, coding drawer & 98-study measures browser | [evalendaro.github.io/prosthetic-embodiment-review](https://evalendaro.github.io/prosthetic-embodiment-review/) |
-| **Companion Perspective (2022)** | *A multi-dimensional framework for prosthetic embodiment: a perspective for translational research* (*JNER*, 19:122) | [doi:10.1186/s12984-022-01102-7](https://doi.org/10.1186/s12984-022-01102-7) · [PMID 36369004](https://pubmed.ncbi.nlm.nih.gov/36369004/) |
-| **Verbatim Springer Supplements** | MD5-verified Additional files 1–4 (`MOESM1`–`MOESM4`) mirrored directly from Springer | [`data/raw/`](data/raw/) · [`CHECKSUMS.md5`](data/raw/CHECKSUMS.md5) |
+| **Source Article (2022)** | *Journal of NeuroEngineering and Rehabilitation*, 19:37 — Open Access (CC-BY 4.0) | [doi:10.1186/s12984-022-01006-6](https://doi.org/10.1186/s12984-022-01006-6) · [PMID 35346251](https://pubmed.ncbi.nlm.nih.gov/35346251/) · [PMC8962549](https://pmc.ncbi.nlm.nih.gov/articles/PMC8962549/) |
+| **Companion Perspective (2022)** | *A multi-dimensional framework for prosthetic embodiment* (*JNER*, 19:122) | [doi:10.1186/s12984-022-01102-7](https://doi.org/10.1186/s12984-022-01102-7) · [PMID 36369004](https://pubmed.ncbi.nlm.nih.gov/36369004/) |
+| **Verbatim Source Supplements** | MD5-verified Additional files 1–4 (`MOESM1`–`MOESM4`) mirrored from Springer | [`data/raw/`](data/raw/) · [`CHECKSUMS.md5`](data/raw/CHECKSUMS.md5) |
 | **Tidy Open Data (CSV & JSON)** | Analysis-ready paper, definition, keyword-divergence, and ownership/agency tables | [`data/processed/`](data/processed/) |
 | **Reproducible Pipeline** | Zero-dependency Python 3 script regenerating all CSVs, JSON, and vector SVG figures | [`scripts/build_all.py`](scripts/build_all.py) |
 
-> **Provenance Note:** All four `.xlsx` workbooks in [`data/raw/`](data/raw/) are preserved verbatim (MD5-verified) from Springer Nature's Open Access supplementary archive under the original **CC-BY 4.0** license, crediting Jan Zbinden, Eva Lendaro, and Max Ortiz-Catalan (2022).
+> **Attribution Note:** The visualization pipeline, lexical analysis, vector figures, and interactive explorer in this repository are original work by **Eva Lendaro**. The underlying raw `.xlsx` tables in [`data/raw/`](data/raw/) are mirrored verbatim (MD5-verified) from Springer Nature's Open Access supplementary files under **CC-BY 4.0** and should be cited to Zbinden, Lendaro, & Ortiz-Catalan (*JNER*, 2022).
 
 ---
 

@@ -156,5 +156,5 @@
 <text x="948" y="529.5" text-anchor="end" font-size="11" font-weight="600" fill="#C2410C">-4.5 log₂OR</text>
 <line x1="28" y1="551" x2="952" y2="551" stroke="#E2E8F0" stroke-width="1" />
 <text x="28" y="571" class="footer">Regex counts on n = 125 definitions (MOESM2). log₂OR &gt; 0 = Phenomenology; &lt; 0 = Body Rep.</text>
-<text x="952" y="571" text-anchor="end" class="footer">Zbinden, Lendaro &amp; Ortiz-Catalan (JNER, 2022) · DOI: 10.1186/s12984-022-01006-6</text>
+<text x="952" y="571" text-anchor="end" class="footer">Viz: E. Lendaro · Data: Zbinden et al. (JNER, 2022) · 10.1186/s12984-022-01006-6</text>
 </svg>

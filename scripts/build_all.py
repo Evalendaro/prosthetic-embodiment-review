@@ -713,7 +713,7 @@ def svg_footer(width: int, height: int, note: str) -> list[str]:
     return [
         f'<line x1="28" y1="{height - 34}" x2="{width - 28}" y2="{height - 34}" stroke="{PALETTE["border"]}" stroke-width="1" />',
         f'<text x="28" y="{height - 14}" class="footer">{esc(note)}</text>',
-        f'<text x="{width - 28}" y="{height - 14}" text-anchor="end" class="footer">Zbinden, Lendaro &amp; Ortiz-Catalan (JNER, 2022) · DOI: 10.1186/s12984-022-01006-6</text>',
+        f'<text x="{width - 28}" y="{height - 14}" text-anchor="end" class="footer">Viz: E. Lendaro · Data: Zbinden et al. (JNER, 2022) · 10.1186/s12984-022-01006-6</text>',
         "</svg>",
     ]
 

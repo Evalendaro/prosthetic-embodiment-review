@@ -1,25 +1,18 @@
 cff-version: 1.2.0
-title: "Systematic Review Data, Thematic Coding & Visual Explorer: Prosthetic Embodiment"
-message: "If you use this dataset, code, or visualization suite in your research, please cite the Journal of NeuroEngineering and Rehabilitation (2022) article."
-type: dataset
+title: "Prosthetic Embodiment Explorer: Definitions, Keywords & Measures Visualization"
+message: "If you use the visualizations or code, please credit this repository; if you use the underlying systematic review data, please cite the Journal of NeuroEngineering and Rehabilitation (2022) article below."
+type: software
 authors:
-  - given-names: Jan
-    family-names: Zbinden
-    affiliation: "Center for Bionics and Pain Research; Chalmers University of Technology"
   - given-names: Eva
     family-names: Lendaro
-    affiliation: "Center for Bionics and Pain Research; Chalmers University of Technology; Massachusetts Institute of Technology"
+    affiliation: "Massachusetts Institute of Technology"
     orcid: "https://orcid.org/0000-0001-9545-7633"
-  - given-names: Max
-    family-names: Ortiz-Catalan
-    affiliation: "Center for Bionics and Pain Research; Chalmers University of Technology; Sahlgrenska University Hospital; University of Gothenburg"
-    orcid: "https://orcid.org/0000-0002-6084-3865"
 repository-code: "https://github.com/Evalendaro/prosthetic-embodiment-review"
 url: "https://evalendaro.github.io/prosthetic-embodiment-review/"
 identifiers:
   - type: doi
     value: "10.1186/s12984-022-01006-6"
-    description: "Published Open Access article in Journal of NeuroEngineering and Rehabilitation (2022) 19:37"
+    description: "Source article (data origin): Journal of NeuroEngineering and Rehabilitation (2022) 19:37"
   - type: doi
     value: "10.1186/s12984-022-01102-7"
     description: "Companion perspective article: A multi-dimensional framework for prosthetic embodiment (JNER 2022, 19:122)"

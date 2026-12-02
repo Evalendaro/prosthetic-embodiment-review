@@ -92,5 +92,5 @@
 <text x="701" y="457.4" class="lbl">Felt inclusion in body schema / rep. <tspan font-weight="700" fill="#0F766E">(5)</tspan></text>
 <line x1="28" y1="486" x2="952" y2="486" stroke="#E2E8F0" stroke-width="1" />
 <text x="28" y="506" class="footer">Alluvial mass reflects all n = 125 verbatim definitions coded in Additional file 2 (MOESM2).</text>
-<text x="952" y="506" text-anchor="end" class="footer">Zbinden, Lendaro &amp; Ortiz-Catalan (JNER, 2022) · DOI: 10.1186/s12984-022-01006-6</text>
+<text x="952" y="506" text-anchor="end" class="footer">Viz: E. Lendaro · Data: Zbinden et al. (JNER, 2022) · 10.1186/s12984-022-01006-6</text>
 </svg>

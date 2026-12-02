@@ -110,5 +110,5 @@
 <text x="804.0" y="401.0" font-size="11.5" font-weight="700" fill="#334155">3</text>
 <line x1="28" y1="431" x2="952" y2="431" stroke="#E2E8F0" stroke-width="1" />
 <text x="28" y="451" class="footer">43.3% of papers omit a definition (34) or switch themes internally (18). Venues harmonized.</text>
-<text x="952" y="451" text-anchor="end" class="footer">Zbinden, Lendaro &amp; Ortiz-Catalan (JNER, 2022) · DOI: 10.1186/s12984-022-01006-6</text>
+<text x="952" y="451" text-anchor="end" class="footer">Viz: E. Lendaro · Data: Zbinden et al. (JNER, 2022) · 10.1186/s12984-022-01006-6</text>
 </svg>
